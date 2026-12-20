@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: dr3priv
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: "python dr3privsrv.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.0"
